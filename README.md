@@ -1,2 +1,3 @@
 # Checklist_app
-With codex app,  ChatGPT
+Made With codex app
+Idea from ChatGPT
